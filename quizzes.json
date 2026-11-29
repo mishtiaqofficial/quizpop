@@ -14459,5 +14459,20 @@
     "description": "Find out which cozy, relaxing video game is your perfect winter escape with this fun personality quiz! Get your ideal game recommendation today.",
     "url": "/quiz/cozy-game-winter-escape-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "holiday-pet-fashion-quiz",
+    "title": "What Holiday Fashion Match Fits Your Pet's Style?",
+    "category": "personality",
+    "tags": [
+      "pet fashion",
+      "holiday quiz",
+      "dog outfits",
+      "cat fashion",
+      "pet personality"
+    ],
+    "description": "Discover which cute holiday pet fashion trend matches your pet's personality! Is your dog or cat cozy, fancy, or playful? Take the fun quiz now!",
+    "url": "/quiz/holiday-pet-fashion-quiz/",
+    "questions_count": 6
   }
 ]
