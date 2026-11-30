@@ -14474,5 +14474,20 @@
     "description": "Discover which cute holiday pet fashion trend matches your pet's personality! Is your dog or cat cozy, fancy, or playful? Take the fun quiz now!",
     "url": "/quiz/holiday-pet-fashion-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "viral-music-listening-persona-quiz",
+    "title": "What Is Your Viral Music Listening Persona?",
+    "category": "personality",
+    "tags": [
+      "music",
+      "personality",
+      "quiz",
+      "listening",
+      "vibes"
+    ],
+    "description": "Find out your viral music listening persona! Answer 6 fun questions about your playlist habits and headphone routines to discover your unique sound vibe.",
+    "url": "/quiz/viral-music-listening-persona-quiz/",
+    "questions_count": 6
   }
 ]
