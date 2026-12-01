@@ -14489,5 +14489,20 @@
     "description": "Find out your viral music listening persona! Answer 6 fun questions about your playlist habits and headphone routines to discover your unique sound vibe.",
     "url": "/quiz/viral-music-listening-persona-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "christmas-personality-quiz",
+    "title": "Which Holiday Icon Are You? Christmas Personality Quiz",
+    "category": "personality",
+    "tags": [
+      "christmas",
+      "movies",
+      "personality",
+      "holiday",
+      "fun"
+    ],
+    "description": "Find your holiday match with our fun christmas personality quiz! Are you a jolly elf or a festive grump? Take the quiz now to discover your character.",
+    "url": "/quiz/christmas-personality-quiz/",
+    "questions_count": 6
   }
 ]
