@@ -14504,5 +14504,20 @@
     "description": "Find your holiday match with our fun christmas personality quiz! Are you a jolly elf or a festive grump? Take the quiz now to discover your character.",
     "url": "/quiz/christmas-personality-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "decipher-the-cat-housecat-viewpoint-riddles",
+    "title": "Decipher the Cat: Housecat Viewpoint Riddles",
+    "category": "riddles",
+    "tags": [
+      "cat riddles",
+      "pet riddles",
+      "brain teasers",
+      "feline logic",
+      "fun riddles"
+    ],
+    "description": "Test your feline decoding skills with six tricky riddles written entirely from a domestic cat's point of view! Can you solve them all?",
+    "url": "/quiz/decipher-the-cat-housecat-viewpoint-riddles/",
+    "questions_count": 6
   }
 ]
