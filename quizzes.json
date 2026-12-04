@@ -14519,5 +14519,20 @@
     "description": "Test your feline decoding skills with six tricky riddles written entirely from a domestic cat's point of view! Can you solve them all?",
     "url": "/quiz/decipher-the-cat-housecat-viewpoint-riddles/",
     "questions_count": 6
+  },
+  {
+    "slug": "guess-the-2000s-holiday-hit-song",
+    "title": "Guess the 2000s Holiday Hit Song!",
+    "category": "trivia",
+    "tags": [
+      "2000s",
+      "holiday",
+      "music",
+      "lyrics",
+      "trivia"
+    ],
+    "description": "Test your nostalgic festive music knowledge! Can you guess these classic 2000s holiday hit songs from just a single line of lyrics?",
+    "url": "/quiz/guess-the-2000s-holiday-hit-song/",
+    "questions_count": 6
   }
 ]
