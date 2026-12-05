@@ -14534,5 +14534,20 @@
     "description": "Test your nostalgic festive music knowledge! Can you guess these classic 2000s holiday hit songs from just a single line of lyrics?",
     "url": "/quiz/guess-the-2000s-holiday-hit-song/",
     "questions_count": 6
+  },
+  {
+    "slug": "viral-cozy-winter-soup-quiz",
+    "title": "Which Viral Cozy Winter Soup Matches Your Vibe?",
+    "category": "personality",
+    "tags": [
+      "winter",
+      "soup",
+      "cozy",
+      "recipes",
+      "food quiz"
+    ],
+    "description": "Take this cozy quiz to discover which viral winter soup recipe matches your personality, winter aesthetic, and daily vibe this season!",
+    "url": "/quiz/viral-cozy-winter-soup-quiz/",
+    "questions_count": 6
   }
 ]
