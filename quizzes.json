@@ -14549,5 +14549,20 @@
     "description": "Take this cozy quiz to discover which viral winter soup recipe matches your personality, winter aesthetic, and daily vibe this season!",
     "url": "/quiz/viral-cozy-winter-soup-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "which-90s-winter-fashion-staple-are-you",
+    "title": "Which 90s Winter Fashion Staple Are You?",
+    "category": "personality",
+    "tags": [
+      "90s fashion",
+      "winter style",
+      "retro",
+      "personality quiz",
+      "nostalgia"
+    ],
+    "description": "Take our fun personality quiz to discover which iconic 90s winter fashion staple matches your cold-weather aesthetic and retro personal style!",
+    "url": "/quiz/which-90s-winter-fashion-staple-are-you/",
+    "questions_count": 6
   }
 ]
