@@ -14564,5 +14564,20 @@
     "description": "Take our fun personality quiz to discover which iconic 90s winter fashion staple matches your cold-weather aesthetic and retro personal style!",
     "url": "/quiz/which-90s-winter-fashion-staple-are-you/",
     "questions_count": 6
+  },
+  {
+    "slug": "luxury-green-velvet-winter-vibe-quiz",
+    "title": "What Luxury Green Velvet Shade Matches Your Winter Vibe?",
+    "category": "personality",
+    "tags": [
+      "winter fashion",
+      "home decor",
+      "green velvet",
+      "color quiz",
+      "aesthetic"
+    ],
+    "description": "Discover which luxury shade of deep velvet or forest green matches your personal winter fashion and home decor aesthetic with this fun personality quiz!",
+    "url": "/quiz/luxury-green-velvet-winter-vibe-quiz/",
+    "questions_count": 6
   }
 ]
