@@ -14579,5 +14579,20 @@
     "description": "Discover which luxury shade of deep velvet or forest green matches your personal winter fashion and home decor aesthetic with this fun personality quiz!",
     "url": "/quiz/luxury-green-velvet-winter-vibe-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "mischievous-pet-holiday-riddles",
+    "title": "Can You Solve These Mischievous Pet Holiday Riddles?",
+    "category": "riddles",
+    "tags": [
+      "riddles",
+      "holiday",
+      "pets",
+      "christmas",
+      "fun"
+    ],
+    "description": "Test your brain with fun holiday riddles written from the perspective of sneaky dogs and cats! Can you guess what holiday objects they are messing with?",
+    "url": "/quiz/mischievous-pet-holiday-riddles/",
+    "questions_count": 6
   }
 ]
