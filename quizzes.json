@@ -14594,5 +14594,20 @@
     "description": "Test your brain with fun holiday riddles written from the perspective of sneaky dogs and cats! Can you guess what holiday objects they are messing with?",
     "url": "/quiz/mischievous-pet-holiday-riddles/",
     "questions_count": 6
+  },
+  {
+    "slug": "niche-music-subgenre-aesthetic-quiz",
+    "title": "What Niche Music Sub-Genre Is Your Vibe?",
+    "category": "personality",
+    "tags": [
+      "music",
+      "aesthetic",
+      "personality",
+      "subgenre",
+      "vibes"
+    ],
+    "description": "Take this fun personality quiz to discover which trending niche music sub-genre and aesthetic matches your inner vibe and daily listening habits!",
+    "url": "/quiz/niche-music-subgenre-aesthetic-quiz/",
+    "questions_count": 6
   }
 ]
