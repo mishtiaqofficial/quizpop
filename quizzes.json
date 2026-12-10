@@ -14609,5 +14609,20 @@
     "description": "Take this fun personality quiz to discover which trending niche music sub-genre and aesthetic matches your inner vibe and daily listening habits!",
     "url": "/quiz/niche-music-subgenre-aesthetic-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "2026-viral-music-persona-holiday-vibe",
+    "title": "Which 2026 Viral Music Persona Is Your Holiday Vibe?",
+    "category": "personality",
+    "tags": [
+      "music",
+      "holiday",
+      "personality quiz",
+      "viral trends",
+      "pop culture"
+    ],
+    "description": "Find out which 2026 viral music persona matches your holiday vibe with this fun, quick personality quiz!",
+    "url": "/quiz/2026-viral-music-persona-holiday-vibe/",
+    "questions_count": 6
   }
 ]
