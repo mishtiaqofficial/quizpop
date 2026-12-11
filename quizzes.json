@@ -14624,5 +14624,20 @@
     "description": "Find out which 2026 viral music persona matches your holiday vibe with this fun, quick personality quiz!",
     "url": "/quiz/2026-viral-music-persona-holiday-vibe/",
     "questions_count": 6
+  },
+  {
+    "slug": "viral-holiday-cookie-decorating-style-quiz",
+    "title": "Which Viral Holiday Cookie Decorating Style Matches You?",
+    "category": "personality",
+    "tags": [
+      "baking",
+      "holidays",
+      "cookies",
+      "personality",
+      "trends"
+    ],
+    "description": "Which viral holiday cookie decorating style matches your personality? Take this fun baking vibe quiz to discover your holiday cookie aesthetic!",
+    "url": "/quiz/viral-holiday-cookie-decorating-style-quiz/",
+    "questions_count": 6
   }
 ]
