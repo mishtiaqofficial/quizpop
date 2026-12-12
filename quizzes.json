@@ -14639,5 +14639,20 @@
     "description": "Which viral holiday cookie decorating style matches your personality? Take this fun baking vibe quiz to discover your holiday cookie aesthetic!",
     "url": "/quiz/viral-holiday-cookie-decorating-style-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "cozy-winter-cabin-holiday-alter-ego",
+    "title": "Design Your Cozy Cabin To Find Your Holiday Alter Ego",
+    "category": "personality",
+    "tags": [
+      "winter cabin",
+      "holiday quiz",
+      "cozy getaway",
+      "personality test",
+      "holiday alter ego"
+    ],
+    "description": "Design your dream winter cabin retreat with warm fires and sweet treats to discover your true holiday alter ego! Takes under two minutes.",
+    "url": "/quiz/cozy-winter-cabin-holiday-alter-ego/",
+    "questions_count": 6
   }
 ]
