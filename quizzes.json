@@ -14669,5 +14669,20 @@
     "description": "Discover which viral holiday song matches your main character energy! Take our fun 6-question quiz to find your ultimate festive soundtrack.",
     "url": "/quiz/viral-holiday-song-main-character-energy/",
     "questions_count": 6
+  },
+  {
+    "slug": "white-elephant-player-quiz",
+    "title": "What Type of White Elephant Player Are You?",
+    "category": "personality",
+    "tags": [
+      "white elephant",
+      "holiday games",
+      "christmas quiz",
+      "personality test",
+      "party games"
+    ],
+    "description": "What type of White Elephant party player are you? Take this fun personality quiz to find out if you are a master strategist, cozy guest, or funny prankster!",
+    "url": "/quiz/white-elephant-player-quiz/",
+    "questions_count": 6
   }
 ]
