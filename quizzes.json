@@ -14684,5 +14684,20 @@
     "description": "What type of White Elephant party player are you? Take this fun personality quiz to find out if you are a master strategist, cozy guest, or funny prankster!",
     "url": "/quiz/white-elephant-player-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "2000s-winter-fashion-trend-quiz",
+    "title": "Which 2000s Winter Fashion Trend Is Your Aesthetic?",
+    "category": "personality",
+    "tags": [
+      "2000s fashion",
+      "y2k style",
+      "winter trends",
+      "personality quiz",
+      "nostalgia"
+    ],
+    "description": "Discover which iconic 2000s winter fashion trend matches your aesthetic! Take this fun Y2K style quiz to find your classic cold-weather look.",
+    "url": "/quiz/2000s-winter-fashion-trend-quiz/",
+    "questions_count": 6
   }
 ]
