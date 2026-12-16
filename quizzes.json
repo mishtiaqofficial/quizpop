@@ -14699,5 +14699,20 @@
     "description": "Discover which iconic 2000s winter fashion trend matches your aesthetic! Take this fun Y2K style quiz to find your classic cold-weather look.",
     "url": "/quiz/2000s-winter-fashion-trend-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "what-does-your-2000s-winter-coat-say-about-you",
+    "title": "What Does Your 2000s Winter Coat Say About You?",
+    "category": "personality",
+    "tags": [
+      "2000s",
+      "fashion",
+      "nostalgia",
+      "winter",
+      "personality"
+    ],
+    "description": "Take this fun quiz to see what your favorite 2000s winter coat reveals about your personality. Are you a trendsetter or a comfort-seeker?",
+    "url": "/quiz/what-does-your-2000s-winter-coat-say-about-you/",
+    "questions_count": 6
   }
 ]
