@@ -14714,5 +14714,20 @@
     "description": "Take this fun quiz to see what your favorite 2000s winter coat reveals about your personality. Are you a trendsetter or a comfort-seeker?",
     "url": "/quiz/what-does-your-2000s-winter-coat-say-about-you/",
     "questions_count": 6
+  },
+  {
+    "slug": "holiday-gift-wrapper-type-quiz",
+    "title": "What Type of Holiday Gift Wrapper Are You?",
+    "category": "personality",
+    "tags": [
+      "holiday",
+      "gifts",
+      "personality",
+      "us",
+      "quiz"
+    ],
+    "description": "Are you a perfectionist with the tape or a creative artist with the ribbon? Take our holiday gift wrapper quiz to find your unique festive style today!",
+    "url": "/quiz/holiday-gift-wrapper-type-quiz/",
+    "questions_count": 6
   }
 ]
