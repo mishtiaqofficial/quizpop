@@ -14729,5 +14729,20 @@
     "description": "Are you a perfectionist with the tape or a creative artist with the ribbon? Take our holiday gift wrapper quiz to find your unique festive style today!",
     "url": "/quiz/holiday-gift-wrapper-type-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "cat-holiday-riddles-quiz",
+    "title": "Cat Holiday Riddles: Can You Guess Them All?",
+    "category": "riddles",
+    "tags": [
+      "holiday riddles",
+      "cat riddles",
+      "christmas trivia",
+      "brain teasers",
+      "fun riddles"
+    ],
+    "description": "Test your brain with sneaky holiday riddles written from a chaotic cat's point of view! Can you figure out what this feline is bothering?",
+    "url": "/quiz/cat-holiday-riddles-quiz/",
+    "questions_count": 6
   }
 ]
