@@ -14744,5 +14744,20 @@
     "description": "Test your brain with sneaky holiday riddles written from a chaotic cat's point of view! Can you figure out what this feline is bothering?",
     "url": "/quiz/cat-holiday-riddles-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "gingerbread-house-fail-architectural-flaw-quiz",
+    "title": "Gingerbread House Fails: Can You Spot the Flaw?",
+    "category": "trivia",
+    "tags": [
+      "gingerbread",
+      "holiday baking",
+      "fails",
+      "trivia",
+      "architecture"
+    ],
+    "description": "Test your holiday building knowledge! Match viral gingerbread house collapses to the real baking and structural flaws that caused them.",
+    "url": "/quiz/gingerbread-house-fail-architectural-flaw-quiz/",
+    "questions_count": 6
   }
 ]
