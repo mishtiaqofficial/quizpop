@@ -14759,5 +14759,20 @@
     "description": "Test your holiday building knowledge! Match viral gingerbread house collapses to the real baking and structural flaws that caused them.",
     "url": "/quiz/gingerbread-house-fail-architectural-flaw-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "build-hot-cocoa-holiday-movie-soulmate",
+    "title": "Build Your Dream Hot Cocoa to Find Your Holiday Movie Soulmate",
+    "category": "personality",
+    "tags": [
+      "holiday quiz",
+      "hot cocoa",
+      "christmas movies",
+      "personality quiz",
+      "winter fun"
+    ],
+    "description": "Build your dream mug of hot cocoa with toppings and flavors to discover which classic holiday movie matches your soulmate vibe this winter!",
+    "url": "/quiz/build-hot-cocoa-holiday-movie-soulmate/",
+    "questions_count": 6
   }
 ]
