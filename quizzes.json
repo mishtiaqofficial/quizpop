@@ -14774,5 +14774,20 @@
     "description": "Build your dream mug of hot cocoa with toppings and flavors to discover which classic holiday movie matches your soulmate vibe this winter!",
     "url": "/quiz/build-hot-cocoa-holiday-movie-soulmate/",
     "questions_count": 6
+  },
+  {
+    "slug": "pandora-elemental-clan-quiz",
+    "title": "Which Pandora Clan Do You Belong To?",
+    "category": "personality",
+    "tags": [
+      "avatar",
+      "pandora",
+      "navi",
+      "clans",
+      "personality"
+    ],
+    "description": "Find out which Na'vi clan from Pandora matches your personality! Take our fun quiz to see if you are Omatikaya, Metkayina, or Tayrangi.",
+    "url": "/quiz/pandora-elemental-clan-quiz/",
+    "questions_count": 6
   }
 ]
