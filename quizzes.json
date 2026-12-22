@@ -14789,5 +14789,20 @@
     "description": "Find out which Na'vi clan from Pandora matches your personality! Take our fun quiz to see if you are Omatikaya, Metkayina, or Tayrangi.",
     "url": "/quiz/pandora-elemental-clan-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "gourmet-hot-chocolate-weekend-quiz",
+    "title": "What Gourmet Hot Chocolate Match Are You?",
+    "category": "personality",
+    "tags": [
+      "hot chocolate",
+      "winter treats",
+      "personality quiz",
+      "cozy vibes",
+      "dessert"
+    ],
+    "description": "Find out which gourmet hot chocolate flavor combination matches your weekend vibe with this fun personality quiz! Perfect for cozy winter days.",
+    "url": "/quiz/gourmet-hot-chocolate-weekend-quiz/",
+    "questions_count": 6
   }
 ]
