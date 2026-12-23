@@ -14804,5 +14804,20 @@
     "description": "Find out which gourmet hot chocolate flavor combination matches your weekend vibe with this fun personality quiz! Perfect for cozy winter days.",
     "url": "/quiz/gourmet-hot-chocolate-weekend-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "finish-the-lyrics-animated-movie-hits",
+    "title": "Finish The Lyrics: Animated Movie Hits!",
+    "category": "trivia",
+    "tags": [
+      "animated movies",
+      "family music",
+      "trivia",
+      "pop songs",
+      "kids quiz"
+    ],
+    "description": "Can you complete the lyrics to this season's best animated family movie songs? Take this fun trivia quiz and test your musical knowledge now!",
+    "url": "/quiz/finish-the-lyrics-animated-movie-hits/",
+    "questions_count": 6
   }
 ]
