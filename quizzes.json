@@ -14819,5 +14819,20 @@
     "description": "Can you complete the lyrics to this season's best animated family movie songs? Take this fun trivia quiz and test your musical knowledge now!",
     "url": "/quiz/finish-the-lyrics-animated-movie-hits/",
     "questions_count": 6
+  },
+  {
+    "slug": "diy-ugly-sweater-holiday-vibe-quiz",
+    "title": "What Does Your DIY Ugly Sweater Say About Your Vibe?",
+    "category": "personality",
+    "tags": [
+      "ugly sweater",
+      "holiday quiz",
+      "diy crafts",
+      "christmas personality",
+      "festive vibe"
+    ],
+    "description": "Create your ultimate DIY ugly holiday sweater in this fun personality quiz to uncover your true festive style and party vibe!",
+    "url": "/quiz/diy-ugly-sweater-holiday-vibe-quiz/",
+    "questions_count": 6
   }
 ]
