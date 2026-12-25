@@ -14834,5 +14834,20 @@
     "description": "Create your ultimate DIY ugly holiday sweater in this fun personality quiz to uncover your true festive style and party vibe!",
     "url": "/quiz/diy-ugly-sweater-holiday-vibe-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "guess-the-dressed-up-holiday-pet",
+    "title": "Guess the Dressed-Up Holiday Pet!",
+    "category": "riddles",
+    "tags": [
+      "riddles",
+      "pets",
+      "holidays",
+      "costumes",
+      "animals"
+    ],
+    "description": "Can you solve these adorable riddles to reveal festive pets dressed in holiday outfits? Test your riddle skills now on QuizPop!",
+    "url": "/quiz/guess-the-dressed-up-holiday-pet/",
+    "questions_count": 6
   }
 ]
