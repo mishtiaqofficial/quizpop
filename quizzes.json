@@ -14849,5 +14849,20 @@
     "description": "Can you solve these adorable riddles to reveal festive pets dressed in holiday outfits? Test your riddle skills now on QuizPop!",
     "url": "/quiz/guess-the-dressed-up-holiday-pet/",
     "questions_count": 6
+  },
+  {
+    "slug": "party-animal-or-couch-gremlin-nye-quiz",
+    "title": "Are You a Party Animal or Couch Gremlin This NYE?",
+    "category": "personality",
+    "tags": [
+      "new years eve",
+      "personality quiz",
+      "nye party",
+      "cozy couch",
+      "holiday quiz"
+    ],
+    "description": "Discover your true New Year's Eve vibe! Are you painting the town gold or snuggling on the couch with snacks? Take our fun NYE quiz to find out!",
+    "url": "/quiz/party-animal-or-couch-gremlin-nye-quiz/",
+    "questions_count": 6
   }
 ]
