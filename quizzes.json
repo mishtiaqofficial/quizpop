@@ -14864,5 +14864,20 @@
     "description": "Discover your true New Year's Eve vibe! Are you painting the town gold or snuggling on the couch with snacks? Take our fun NYE quiz to find out!",
     "url": "/quiz/party-animal-or-couch-gremlin-nye-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "viral-pet-nye-resolution-quiz",
+    "title": "Which Viral Pet NYE Resolution Is Your Vibe?",
+    "category": "personality",
+    "tags": [
+      "pets",
+      "new years resolution",
+      "personality quiz",
+      "viral trends",
+      "fun quiz"
+    ],
+    "description": "Take this fun viral pet NYE resolution quiz to discover if your New Year vibe matches a cozy snoozer, a high-energy zoomie lover, or a social pup!",
+    "url": "/quiz/viral-pet-nye-resolution-quiz/",
+    "questions_count": 6
   }
 ]
