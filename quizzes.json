@@ -14879,5 +14879,20 @@
     "description": "Take this fun viral pet NYE resolution quiz to discover if your New Year vibe matches a cozy snoozer, a high-energy zoomie lover, or a social pup!",
     "url": "/quiz/viral-pet-nye-resolution-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "cardboard-pet-fort-architectural-style-quiz",
+    "title": "Which Cardboard Pet Fort Style Fits Your Pet?",
+    "category": "personality",
+    "tags": [
+      "pets",
+      "cardboard",
+      "diy",
+      "cats",
+      "dogs"
+    ],
+    "description": "Take our fun quiz to discover the best cardboard pet fort architectural style for your pet's unique personality!",
+    "url": "/quiz/cardboard-pet-fort-architectural-style-quiz/",
+    "questions_count": 6
   }
 ]
