@@ -14894,5 +14894,20 @@
     "description": "Take our fun quiz to discover the best cardboard pet fort architectural style for your pet's unique personality!",
     "url": "/quiz/cardboard-pet-fort-architectural-style-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "weird-white-elephant-gift-aura-quiz",
+    "title": "Which Weird White Elephant Gift Are You?",
+    "category": "personality",
+    "tags": [
+      "holiday",
+      "gift",
+      "funny",
+      "white elephant",
+      "quiz"
+    ],
+    "description": "Which bizarre White Elephant gift matches your comedic aura? Take this fun personality quiz to find your hilarious holiday gag gift spirit animal today!",
+    "url": "/quiz/weird-white-elephant-gift-aura-quiz/",
+    "questions_count": 6
   }
 ]
