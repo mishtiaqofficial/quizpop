@@ -14909,5 +14909,20 @@
     "description": "Which bizarre White Elephant gift matches your comedic aura? Take this fun personality quiz to find your hilarious holiday gag gift spirit animal today!",
     "url": "/quiz/weird-white-elephant-gift-aura-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "cozy-winter-video-game-world-quiz",
+    "title": "Which Cozy Winter Video Game World Should You Live In?",
+    "category": "personality",
+    "tags": [
+      "cozy games",
+      "gaming quiz",
+      "winter gaming",
+      "video games",
+      "personality quiz"
+    ],
+    "description": "Find out which cozy winter video game world fits your personality! Take our quick quiz to discover your ideal frosty gaming paradise.",
+    "url": "/quiz/cozy-winter-video-game-world-quiz/",
+    "questions_count": 6
   }
 ]
