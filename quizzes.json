@@ -14924,5 +14924,20 @@
     "description": "Find out which cozy winter video game world fits your personality! Take our quick quiz to discover your ideal frosty gaming paradise.",
     "url": "/quiz/cozy-winter-video-game-world-quiz/",
     "questions_count": 6
+  },
+  {
+    "slug": "which-global-pastry-matches-your-vibe",
+    "title": "Which Global Pastry Matches Your Vibe?",
+    "category": "personality",
+    "tags": [
+      "pastry",
+      "personality quiz",
+      "food quiz",
+      "global treats",
+      "quizpop"
+    ],
+    "description": "Take this fun quiz to discover which famous global pastry matches your ultimate personality vibe! Are you a French croissant or a Spanish churro?",
+    "url": "/quiz/which-global-pastry-matches-your-vibe/",
+    "questions_count": 6
   }
 ]
