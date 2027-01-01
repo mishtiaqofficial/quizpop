@@ -14939,5 +14939,20 @@
     "description": "Take this fun quiz to discover which famous global pastry matches your ultimate personality vibe! Are you a French croissant or a Spanish churro?",
     "url": "/quiz/which-global-pastry-matches-your-vibe/",
     "questions_count": 6
+  },
+  {
+    "slug": "which-animated-movie-protagonist-are-you",
+    "title": "Which Animated Movie Protagonist Are You?",
+    "category": "personality",
+    "tags": [
+      "animated movies",
+      "personality quiz",
+      "cartoon hero",
+      "main character",
+      "pop culture"
+    ],
+    "description": "Take our fun personality quiz to discover which iconic animated movie protagonist matches your main character energy and everyday quirks!",
+    "url": "/quiz/which-animated-movie-protagonist-are-you/",
+    "questions_count": 6
   }
 ]
