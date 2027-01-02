@@ -14954,5 +14954,20 @@
     "description": "Take our fun personality quiz to discover which iconic animated movie protagonist matches your main character energy and everyday quirks!",
     "url": "/quiz/which-animated-movie-protagonist-are-you/",
     "questions_count": 6
+  },
+  {
+    "slug": "build-blanket-fort-personality-quiz",
+    "title": "Build A Blanket Fort To Reveal Your Hidden Personality",
+    "category": "personality",
+    "tags": [
+      "blanket fort",
+      "personality quiz",
+      "cozy vibes",
+      "fun quiz",
+      "lifestyle"
+    ],
+    "description": "Build your dream cozy blanket fort in this fun personality quiz to uncover your true hidden traits and relaxed style!",
+    "url": "/quiz/build-blanket-fort-personality-quiz/",
+    "questions_count": 6
   }
 ]
